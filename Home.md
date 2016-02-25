@@ -21,3 +21,6 @@ Angular provides easy data binding between view and model
 Angular provides a controller to specifically handle the view updates
 
 ![Controller to update view](https://docs.angularjs.org/img/guide/concepts-databinding2.png)
+
+Reference : Angular Conceptual Overview @ https://docs.angularjs.org/guide/concepts
+
