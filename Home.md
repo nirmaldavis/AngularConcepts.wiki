@@ -10,3 +10,14 @@ And there are html template use controller properties and methods directly and s
 
 
 Reference : AngularJS: "Controller as" or "$scope"? @ http://codetunnel.io/angularjs-controller-as-or-scope/
+
+## Data Binding
+
+Angular provides easy data binding between view and model
+![Data Binding](https://docs.angularjs.org/img/guide/concepts-databinding1.png)
+
+## Controller
+
+Angular provides a controller to specifically handle the view updates
+
+![Controller to update view](https://docs.angularjs.org/img/guide/concepts-databinding2.png)
